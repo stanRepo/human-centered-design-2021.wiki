@@ -15,7 +15,7 @@ Methode 2: Marijn kan een kaart selecteren door hierop te klikken met zijn track
 
 (Deze bevindingen zijn niet genummerd op orde van belangrijk)
 
-1. In de slides over Marijn was te lezen dat hij veel gebruik maakt van zijn toetsenbord. Tijdens het testen verteld Marijn dat hij het liefst zo min mogelijk tab indrukt. "Hoe minder, hoe beter". Dit is een belangrijk inzicht omdat deze aanname dus niet klopt. Door de grootte van de toetsen op het toetsenbord is het voor Marijn lastig om regelmatig dezelfde knop in te drukken. Deze bevinding werd ook onderbouwd met het resultaat van de test.
+1. In de slides over Marijn was te lezen dat hij veel gebruik maakt van zijn toetsenbord. Tijdens het testen verteld Marijn dat hij het liefst zo min mogelijk tab indrukt. "Hoe minder, hoe beter". Dit is een belangrijk inzicht omdat de aanname dat hij graag ook met zijn toetsenbord werkt dus niet klopt. Door de grootte van de toetsen op het toetsenbord is het voor Marijn lastig om regelmatig dezelfde knop in te drukken. Deze bevinding werd ook onderbouwd met het resultaat van de test.
 
 2. Marijn geeft tijdens de test aan dat hij het liefst zoveel mogelijk zijn track pad gebruikt. Ook al heeft hij ook bij het gebruik van een track pad nog steeds moeite (in vergelijking tot andere personen) met het gebruik van zijn computer, het is voor hem goed mogelijk om de test uit te voeren met de track pad. 
 
