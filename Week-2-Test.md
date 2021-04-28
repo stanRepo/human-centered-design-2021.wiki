@@ -1,6 +1,6 @@
 De 2e test vond plaats op donderdag 15-04-2020. Marijn was helaas niet aanwezig dus wij hebben onze testen uitgevoerd met Vasilis. Dit is het verslag van dat testmoment.
 
-Hypothese:  Het is voor Marijn makkelijker om kaartjes te verplaatsen / weg te gooien als hij er meerdere tegelijk kan "drag&droppen"
+# Hypothese:  Het is voor Marijn makkelijker om kaartjes te verplaatsen / weg te gooien als hij er meerdere tegelijk kan "drag&droppen"
 
 Dit testverslag is voorgekomen uit de stelling van Marijn uit de eerste test van week 1. Nadat ik een vraag stelde over tabben gaf hij aan: "Hoe minder tabben, hoe beter". Dit zette mij aan het denken. Hoe minder tabben, knoppen drukken, slepen, muisbewegingen hoe beter. Daarom heb ik voor deze week een test ontwikkeld die multi-drag support. Hier heb ik de volgende user scenario bij geschreven:
 
