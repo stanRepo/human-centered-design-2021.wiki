@@ -22,3 +22,4 @@ Test resultaten:
 - Er is nog geen forgiveness voor fouten door de gebruiker. Bijvoorbeeld: Maak het hele handje leeg of maak de laatste actie ongedaan. (knop)
 - De knop voor "plaats terug" is te klein. Dit maakt het voor Marijn lastig om op te drukken.
 - Affordance is nog niet goed toegepast. Zie antwoord A1
+- Marijn gaf aan dat het concept van multi-select met elementen die aan de muis "plakken" "kei gaaf" is.
