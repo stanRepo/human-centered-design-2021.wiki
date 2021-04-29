@@ -1,1 +1,1 @@
-Welcome to the human-centered-design-2021 wiki!
+Alle testverslagen staan in hun eigen pagina in deze wiki beschreven
