@@ -13,13 +13,14 @@ _Hij is niet into the kleurtjes. ALTIJD dark-mode._
    _- 3 beeldschermen_
    Alles open laten staan.
    Keyboard, trackpad
-   Waar liggen jouw grootste pijnpunten bij het gebruik van het internet?
+4. Waar liggen jouw grootste pijnpunten bij het gebruik van het internet?
    Hoe minder hij hoeft te doen, hoe beter het is.
-   Welke tools gebruik je om je te ondersteunen?
-   Wat voor browser gebruik je? - Mac besturingssysteem
-   Heb je voorbeelden van sites die je fijn vindt om te gebruiken?
+
+5. Welke tools gebruik je om je te ondersteunen?
+6. Wat voor browser gebruik je? - Mac besturingssysteem
+7. Heb je voorbeelden van sites die je fijn vindt om te gebruiken?
    Editor: Vi(m)
-   Zo niet, dan VI(m) shortcuts in andere apps
+8. Zo niet, dan VI(m) shortcuts in andere apps
    Komodo editor
    Browser: Chrome
 
