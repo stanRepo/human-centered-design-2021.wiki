@@ -18,3 +18,8 @@ De hoofdpunten zijn:
 Mijn vragen aan Vasilis:
 - Wat vind je van het Concept: Goed concept
 - Is dit fijner werken voor jou: Ja het is organisatorisch sneller en efficienter
+
+
+## Conclusie week 2
+
+De test is goed gelukt. De feedback beslaat vooral UI gerelateerde punten. Vasilis (=testpersoon deze test) geeft aan dat het voor hem nog niet duidelijk is dat er een multi-select interactiemodel schuil gaat in de site. Hij kan het per ongeluk helemaal niet gebruiken. Als in: Doordat hij niet kan zien dat het bestaat begrijpt hij niet goed hoe het concept gebruikt moet worden en daardoor gaat hij als testpersoon per ongluk op de oude "conventionele" manier 1 voor 1 verplaatsen. Dit is een interessant inzicht en het laat zien dat ik nog meer aandacht moet besteden aan het zichtbaar maken van de interactie mogelijkheden. 
